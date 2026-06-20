@@ -1,0 +1,7 @@
+﻿الملف,الوصف
+**[main.py](sandbox:///mnt/agents/output/pharma_sudan_server/main.py)**,الخادم الرئيسي
+**[index.html](sandbox:///mnt/agents/output/pharma_sudan_server/static/index.html)**,واجهة المستخدم
+**[Dockerfile](sandbox:///mnt/agents/output/pharma_sudan_server/Dockerfile)**,Docker
+**[requirements.txt](sandbox:///mnt/agents/output/pharma_sudan_server/requirements.txt)**,المكتبات
+**[FREE\_DEPLOY\_GUIDE.md](sandbox:///mnt/agents/output/pharma_sudan_server/FREE_DEPLOY_GUIDE.md)**,**دليل النشر المجاني**
+**[ORACLE\_CLOUD\_GUIDE.md](sandbox:///mnt/agents/output/pharma_sudan_server/ORACLE_CLOUD_GUIDE.md)**,دليل Oracle Cloud (24GB RAM!)
